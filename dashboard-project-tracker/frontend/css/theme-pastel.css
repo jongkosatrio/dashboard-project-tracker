@@ -1,0 +1,158 @@
+/* ==========================================================================
+   HabitFlow — Sistem Desain Warna Pastel (Terang & Gelap)
+   Palet Botanical & Warm Pastel: lembut di mata, kontras WCAG AA+
+   ========================================================================== */
+
+:root,
+[data-theme="pastel-light"] {
+  /* Kanvas & Permukaan */
+  --bg-canvas: #FAF8F5;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F3EFEA;
+  --bg-elevated: #FFFDFB;
+  --bg-glass: rgba(255, 253, 251, 0.88);
+  --bg-input: #FBF9F6;
+
+  /* Hierarki Teks */
+  --text-primary: #2D3338;
+  --text-secondary: #5B646D;
+  --text-muted: #87919C;
+  --text-on-accent: #FFFFFF;
+
+  /* Palet Aksen Pastel Inti */
+  --pastel-sage: #7EB39B;
+  --pastel-sage-strong: #528C73;
+  --pastel-sage-deep: #2D5A47;
+  --pastel-sage-soft: #E5F2EC;
+
+  --pastel-peach: #F0A289;
+  --pastel-peach-strong: #D67A5E;
+  --pastel-peach-deep: #7B3E2B;
+  --pastel-peach-soft: #FCECE6;
+
+  --pastel-sky: #89B5D8;
+  --pastel-sky-strong: #588CB6;
+  --pastel-sky-deep: #295070;
+  --pastel-sky-soft: #E5F0FA;
+
+  --pastel-lavender: #B3A2D7;
+  --pastel-lavender-strong: #846FB6;
+  --pastel-lavender-deep: #4A3973;
+  --pastel-lavender-soft: #EFEBF9;
+
+  --pastel-butter: #EBC978;
+  --pastel-butter-strong: #B9923B;
+  --pastel-butter-deep: #6E5419;
+  --pastel-butter-soft: #FDF5E0;
+
+  --pastel-rose: #E4A1B2;
+  --pastel-rose-strong: #C26E84;
+  --pastel-rose-deep: #753445;
+  --pastel-rose-soft: #FBEBEF;
+
+  /* Semantik */
+  --accent-primary: var(--pastel-sage-strong);
+  --accent-primary-bg: var(--pastel-sage);
+  --accent-primary-soft: var(--pastel-sage-soft);
+  --accent-danger: #C96D7C;
+  --accent-danger-soft: var(--pastel-rose-soft);
+
+  /* Skala Heatmap 5 Tingkat (Pastel Sage) */
+  --heat-0: #EFECE7;
+  --heat-1: #D6ECE1;
+  --heat-2: #A9D8C2;
+  --heat-3: #7BB49A;
+  --heat-4: #4F8A70;
+
+  /* Garis & Kedalaman */
+  --border-soft: rgba(45, 51, 56, 0.08);
+  --border-medium: rgba(45, 51, 56, 0.14);
+  --shadow-sm: 0 2px 8px rgba(86, 77, 68, 0.045);
+  --shadow-card: 0 6px 24px rgba(86, 77, 68, 0.06);
+  --shadow-float: 0 14px 36px rgba(68, 60, 52, 0.12);
+  --ring-track: #ECE7E0;
+}
+
+[data-theme="pastel-dark"] {
+  /* Kanvas & Permukaan (Warm Deep Slate — nyaman, bukan neon gelap) */
+  --bg-canvas: #1D2225;
+  --bg-surface: #262C30;
+  --bg-subtle: #2F363B;
+  --bg-elevated: #2C3338;
+  --bg-glass: rgba(38, 44, 48, 0.9);
+  --bg-input: #22282C;
+
+  /* Hierarki Teks */
+  --text-primary: #EDF1F3;
+  --text-secondary: #B2BDC5;
+  --text-muted: #828E98;
+  --text-on-accent: #18201D;
+
+  /* Aksen Pastel Terdesaturasi Halus untuk Mode Gelap */
+  --pastel-sage: #92C5AE;
+  --pastel-sage-strong: #A6D4BF;
+  --pastel-sage-deep: #D8F0E5;
+  --pastel-sage-soft: rgba(146, 197, 174, 0.16);
+
+  --pastel-peach: #F2B5A0;
+  --pastel-peach-strong: #F6C5B4;
+  --pastel-peach-deep: #FCE5DC;
+  --pastel-peach-soft: rgba(242, 181, 160, 0.16);
+
+  --pastel-sky: #9AC2E0;
+  --pastel-sky-strong: #B1D2EB;
+  --pastel-sky-deep: #DDECF8;
+  --pastel-sky-soft: rgba(154, 194, 224, 0.16);
+
+  --pastel-lavender: #C1B3E2;
+  --pastel-lavender-strong: #D1C5EC;
+  --pastel-lavender-deep: #EAE5F8;
+  --pastel-lavender-soft: rgba(193, 179, 226, 0.16);
+
+  --pastel-butter: #ECD18F;
+  --pastel-butter-strong: #F2DDAA;
+  --pastel-butter-deep: #FAF0D4;
+  --pastel-butter-soft: rgba(236, 209, 143, 0.16);
+
+  --pastel-rose: #E8B1BF;
+  --pastel-rose-strong: #F0C4CF;
+  --pastel-rose-deep: #F9E3E8;
+  --pastel-rose-soft: rgba(232, 177, 191, 0.16);
+
+  --accent-primary: var(--pastel-sage);
+  --accent-primary-bg: var(--pastel-sage);
+  --accent-primary-soft: var(--pastel-sage-soft);
+  --accent-danger: #E8A0B0;
+  --accent-danger-soft: var(--pastel-rose-soft);
+
+  /* Skala Heatmap Mode Gelap */
+  --heat-0: #31383D;
+  --heat-1: #314B42;
+  --heat-2: #446E5E;
+  --heat-3: #649984;
+  --heat-4: #8EC4AC;
+
+  --border-soft: rgba(237, 241, 243, 0.08);
+  --border-medium: rgba(237, 241, 243, 0.15);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.18);
+  --shadow-card: 0 8px 26px rgba(0, 0, 0, 0.24);
+  --shadow-float: 0 18px 40px rgba(0, 0, 0, 0.38);
+  --ring-track: #353D43;
+}
+
+/* Tipografi & Token Layout Global */
+:root {
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --sidebar-width: 268px;
+  --bottom-nav-height: 70px;
+  --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-smooth: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}

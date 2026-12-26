@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="pastel-light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HabitFlow — Progress Tracker Target &amp; Kebiasaan</title>
+  <meta
+    name="description"
+    content="HabitFlow membantu Anda membangun kebiasaan positif harian dan memantau pencapaian target jangka panjang secara terintegrasi dengan antarmuka warna pastel."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/theme-pastel.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Layar Autentikasi & Onboarding (tampil sebelum login / onboarding) -->
+  <div id="auth-root" class="hidden"></div>
+
+  <!-- Kerangka Aplikasi Utama -->
+  <div id="app-root" class="hidden">
+    <!-- Header Mobile -->
+    <header class="mobile-header">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="brand-mark" style="width:34px;height:34px;border-radius:10px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21c4.5-2.5 7-6.5 7-11.5C19 5.5 16 3 12 3S5 5.5 5 9.5C5 14.5 7.5 18.5 12 21Z" />
+            <path d="m9.5 12 1.8 1.8L15 9.8" />
+          </svg>
+        </div>
+        <span class="brand-title" style="font-size:1.05rem;">HabitFlow</span>
+      </div>
+      <div id="mobile-sync-slot"></div>
+    </header>
+
+    <div class="app-shell">
+      <!-- Sidebar Desktop -->
+      <aside class="sidebar" aria-label="Navigasi Utama">
+        <div>
+          <div class="brand">
+            <div class="brand-mark">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21c4.5-2.5 7-6.5 7-11.5C19 5.5 16 3 12 3S5 5.5 5 9.5C5 14.5 7.5 18.5 12 21Z" />
+                <path d="m9.5 12 1.8 1.8L15 9.8" />
+              </svg>
+            </div>
+            <div>
+              <span class="brand-title">HabitFlow</span>
+              <span class="brand-sub">Target &amp; Kebiasaan</span>
+            </div>
+          </div>
+
+          <nav class="nav-list" id="desktop-nav">
+            <button type="button" class="nav-item active" data-tab="today" id="nav-today">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Hari Ini</span>
+            </button>
+            <button type="button" class="nav-item" data-tab="goals" id="nav-goals">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              <span>Target</span>
+            </button>
+            <button type="button" class="nav-item" data-tab="insights" id="nav-insights">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7" rx="1"/><rect x="12" y="6" width="3" height="11" rx="1"/><rect x="17" y="13" width="3" height="4" rx="1"/></svg>
+              <span>Statistik</span>
+            </button>
+            <button type="button" class="nav-item" data-tab="profile" id="nav-profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+              <span>Profil &amp; Pengaturan</span>
+            </button>
+          </nav>
+        </div>
+
+        <div class="sidebar-footer">
+          <div id="sidebar-sync-slot"></div>
+          <div class="user-mini-card" id="sidebar-user-card"></div>
+        </div>
+      </aside>
+
+      <!-- Konten Halaman Aktif -->
+      <main class="main-area" id="main-content" tabindex="-1"></main>
+    </div>
+
+    <!-- Bottom Navigation Bar Mobile -->
+    <nav class="bottom-nav" id="mobile-nav" aria-label="Navigasi Mobile">
+      <button type="button" class="bottom-nav-item active" data-tab="today">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+        <span>Hari Ini</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-tab="goals">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        <span>Target</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-tab="insights">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7" rx="1"/><rect x="12" y="6" width="3" height="11" rx="1"/><rect x="17" y="13" width="3" height="4" rx="1"/></svg>
+        <span>Statistik</span>
+      </button>
+      <button type="button" class="bottom-nav-item" data-tab="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        <span>Profil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Wadah Modal, Tooltip, dan Toast -->
+  <div id="modal-root"></div>
+  <div id="chart-tooltip" class="chart-tooltip hidden"></div>
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
